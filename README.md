@@ -25,7 +25,7 @@ https://yuta-bea.github.io/bodygraph-legal/support.html    サポート（App St
 
 ## 連絡先
 
-`yutabation@gmail.com`（2026-08-20 に4ファイルへ記載済み）
+`rizeen.jp@gmail.com`（2026-11-25 に4ファイルを書き替え。前は yutabation1@gmail.com）
 
 **Appleの審査で連絡先が確認される。** 変更する場合は
 `index.html` / `terms.html` / `privacy.html` / `support.html` の4ファイルすべてを直すこと。
